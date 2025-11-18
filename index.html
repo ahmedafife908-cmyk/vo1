@@ -1,408 +1,206 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>INNOVA</title>
-<meta name="description" content="">
-<meta name="author" content="">
-
-<!-- Favicons
-    ================================================== -->
-<link rel="shortcut icon" href="img/favicon.ico" type="image/x-icon">
-<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
-<link rel="apple-touch-icon" sizes="72x72" href="img/apple-touch-icon-72x72.png">
-<link rel="apple-touch-icon" sizes="114x114" href="img/apple-touch-icon-114x114.png">
-
-<!-- Bootstrap -->
-<link rel="stylesheet" type="text/css"  href="css/bootstrap.css">
-<link rel="stylesheet" type="text/css" href="fonts/font-awesome/css/font-awesome.css">
-
-<!-- Stylesheet
-    ================================================== -->
-<link rel="stylesheet" type="text/css" href="css/style.css">
-<link rel="stylesheet" type="text/css" href="css/nivo-lightbox/nivo-lightbox.css">
-<link rel="stylesheet" type="text/css" href="css/nivo-lightbox/default.css">
-<link href="https://fonts.googleapis.com/css?family=Open+Sans:300,400,600,700" rel="stylesheet">
-<link href="https://fonts.googleapis.com/css?family=Montserrat:400,700" rel="stylesheet">
-
-<!-- HTML5 shim and Respond.js for IE8 support of HTML5 elements and media queries -->
-<!-- WARNING: Respond.js doesn't work if you view the page via file:// -->
-<!--[if lt IE 9]>
-      <script src="https://oss.maxcdn.com/html5shiv/3.7.2/html5shiv.min.js"></script>
-      <script src="https://oss.maxcdn.com/respond/1.4.2/respond.min.js"></script>
-    <![endif]-->
+<html class="light" dir="rtl" lang="ar"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>شركة رؤيا المستقبل</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#033a5a",
+              "secondary": "#f89a20",
+              "background-light": "#FFFFFF",
+              "background-dark": "#101822",
+              "accent-gold": "#D4AF37",
+              "accent-green": "#2E8B57"
+            },
+            fontFamily: {
+              "display": ["Cairo", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings:
+        'FILL' 0,
+        'wght' 400,
+        'GRAD' 0,
+        'opsz' 24
+      }
+    </style>
 </head>
-<body id="page-top" data-spy="scroll" data-target=".navbar-fixed-top">
-<!-- Navigation
-    ==========================================-->
-<nav id="menu" class="navbar navbar-default navbar-fixed-top">
-  <div class="container"> 
-    <!-- Brand and toggle get grouped for better mobile display -->
-    <div class="navbar-header">
-      <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1"> <span class="sr-only">Toggle navigation</span> <span class="icon-bar"></span> <span class="icon-bar"></span> <span class="icon-bar"></span> </button>
-      <a class="navbar-brand page-scroll" href="#page-top">Innova</a>
-      <div class="phone"><span>Call Today</span>320-123-4321</div>
-    </div>
-    
-    <!-- Collect the nav links, forms, and other content for toggling -->
-    <div class="collapse navbar-collapse" id="bs-example-navbar-collapse-1">
-      <ul class="nav navbar-nav navbar-right">
-        <li><a href="#about" class="page-scroll">About</a></li>
-        <li><a href="#services" class="page-scroll">Services</a></li>
-        <li><a href="#portfolio" class="page-scroll">Projects</a></li>
-        <li><a href="#testimonials" class="page-scroll">Testimonials</a></li>
-        <li><a href="#contact" class="page-scroll">Contact</a></li>
-      </ul>
-    </div>
-    <!-- /.navbar-collapse --> 
-  </div>
+<body class="bg-background-light dark:bg-background-dark font-display text-[#101822] dark:text-white">
+<div class="relative flex min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<header class="sticky top-0 z-50 w-full bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm border-b border-[#f0f2f4] dark:border-gray-800">
+<div class="mx-auto flex max-w-7xl items-center justify-between whitespace-nowrap px-4 sm:px-6 lg:px-8 py-3">
+<a class="flex items-center gap-3 text-primary dark:text-white" href="../../../../Vector Smart Object.png">
+<img alt="شعار شركة الصقر للهندسة" class="h-10 w-auto" src="https://imgg.io/images/2025/11/16/26ffbf44705b2a91be388c8e0acd0792.png
+"/>
+<h2 class="text-xl font-bold tracking-tight whitespace-nowrap">شركة رؤيا المستقبل</h2>
+</a>
+<nav class="hidden lg:flex items-center gap-9">
+<a class="text-sm font-medium text-primary dark:text-white hover:text-secondary dark:hover:text-secondary transition-colors" href="#">الرئيسية</a>
+<a class="text-sm font-medium text-primary dark:text-white hover:text-secondary dark:hover:text-secondary transition-colors" href="#about">من نحن</a>
+<a class="text-sm font-medium text-primary dark:text-white hover:text-secondary dark:hover:text-secondary transition-colors" href="#services">خدماتنا</a>
+<a class="text-sm font-medium text-primary dark:text-white hover:text-secondary dark:hover:text-secondary transition-colors" href="#projects">مشاريعنا</a>
+<a class="text-sm font-medium text-primary dark:text-white hover:text-secondary dark:hover:text-secondary transition-colors" href="Contact.html">تواصل معنا</a>
 </nav>
-<!-- Header -->
-<header id="header">
-  <div class="intro">
-    <div class="overlay">
-      <div class="container">
-        <div class="row">
-          <div class="col-md-8 col-md-offset-2 intro-text">
-            <h1>Home Construction<br>
-              & Remodeling</h1>
-            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis sed dapibus leo nec ornare diam. Sed commodo nibh ante facilisis bibendum dolor feugiat at.</p>
-            <a href="#about" class="btn btn-custom btn-lg page-scroll">Learn More</a> </div>
-        </div>
-      </div>
-    </div>
-  </div>
+<div class="flex items-center gap-4">
+<button class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-white text-sm font-bold tracking-wider hover:bg-opacity-90 transition-colors">
+<span class="truncate">EN/ع</span>
+</button>
+<button class="lg:hidden text-primary dark:text-white">
+<span class="material-symbols-outlined text-3xl">menu</span>
+</button>
+</div>
+</div>
 </header>
-<!-- Get Touch Section -->
-<div id="get-touch">
-  <div class="container">
-    <div class="row">
-      <div class="col-xs-12 col-md-6 col-md-offset-1">
-        <h3>Cost for your home renovation project</h3>
-        <p>Get started today and complete our form to request your free estimate</p>
-      </div>
-      <div class="col-xs-12 col-md-4 text-center"><a href="#contact" class="btn btn-custom btn-lg page-scroll">Free Estimate</a></div>
-    </div>
-  </div>
+<main class="flex-1">
+<section class="relative isolate flex min-h-[60vh] flex-col items-center justify-center p-4 text-center">
+<div class="absolute inset-0 -z-10">
+<img src="https://imgg.io/images/2025/11/16/51144aabf4fe021ff1891aeb73c7586a.png" alt="A modern skyscraper in Riyadh at dusk, representing Saudi Arabia's future." width="7999" height="5333" class="h-full w-full object-cover"/>
+<div class="absolute inset-0 bg-primary/70"></div>
 </div>
-<!-- About Section -->
-<div id="about">
-  <div class="container">
-    <div class="row">
-      <div class="col-xs-12 col-md-6"> <img src="img/about.jpg" class="img-responsive" alt=""> </div>
-      <div class="col-xs-12 col-md-6">
-        <div class="about-text">
-          <h2>Who We Are</h2>
-          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
-          <h3>Why Choose Us?</h3>
-          <div class="list-style">
-            <div class="col-lg-6 col-sm-6 col-xs-12">
-              <ul>
-                <li>Years of Experience</li>
-                <li>Fully Insured</li>
-                <li>Cost Control Experts</li>
-                <li>100% Satisfaction Guarantee</li>
-              </ul>
-            </div>
-            <div class="col-lg-6 col-sm-6 col-xs-12">
-              <ul>
-                <li>Free Consultation</li>
-                <li>Satisfied Customers</li>
-                <li>Project Management</li>
-                <li>Affordable Pricing</li>
-              </ul>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
+<div class="z-10 flex max-w-4xl flex-col gap-4">
+<h1 class="text-4xl font-black leading-tight tracking-tighter text-white md:text-6xl">
+                            نبني الجودة… ونصنع المستقبل
+                        </h1>
+<h2 class="text-base font-normal leading-normal text-gray-200 md:text-xl">
+                                نقدم التميز والابتكار في المقاولات والهندسة، بفخر وتوافق مع رؤية 2030.
+                            </h2>
 </div>
-<!-- Services Section -->
-<div id="services">
-  <div class="container">
-    <div class="section-title">
-      <h2>Our Services</h2>
-    </div>
-    <div class="row">
-      <div class="col-md-4">
-        <div class="service-media"> <img src="img/services/service-1.jpg" alt=" "> </div>
-        <div class="service-desc">
-          <h3>New Home Construction</h3>
-          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis sed dapibus leo nec ornare diam sedasd commodo nibh ante facilisis bibendum dolor feugiat at.</p>
-        </div>
-      </div>
-      <div class="col-md-4">
-        <div class="service-media"> <img src="img/services/service-2.jpg" alt=" "> </div>
-        <div class="service-desc">
-          <h3>Home Additions</h3>
-          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis sed dapibus leo nec ornare diam sedasd commodo nibh ante facilisis bibendum dolor feugiat at. Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
-        </div>
-      </div>
-      <div class="col-md-4">
-        <div class="service-media"> <img src="img/services/service-3.jpg" alt=" "> </div>
-        <div class="service-desc">
-          <h3>Bathroom Remodels</h3>
-          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis sed dapibus leo nec ornare diam sedasd commodo nibh ante facilisis bibendum dolor feugiat at.</p>
-        </div>
-      </div>
-    </div>
-    <div class="row">
-      <div class="col-md-4">
-        <div class="service-media"> <img src="img/services/service-4.jpg" alt=" "> </div>
-        <div class="service-desc">
-          <h3>Kitchen Remodels</h3>
-          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis sed dapibus leo nec ornare diam sedasd commodo nibh ante facilisis bibendum dolor feugiat at.</p>
-        </div>
-      </div>
-      <div class="col-md-4">
-        <div class="service-media"> <img src="img/services/service-5.jpg" alt=" "> </div>
-        <div class="service-desc">
-          <h3>Windows & Doors</h3>
-          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis sed dapibus leo nec ornare diam sedasd commodo nibh ante facilisis bibendum dolor feugiat at.</p>
-        </div>
-      </div>
-      <div class="col-md-4">
-        <div class="service-media"> <img src="img/services/service-6.jpg" alt=" "> </div>
-        <div class="service-desc">
-          <h3>Decks & Porches</h3>
-          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis sed dapibus leo nec ornare diam sedasd commodo nibh ante facilisis bibendum dolor feugiat at.</p>
-        </div>
-      </div>
-    </div>
-  </div>
+<div class="z-10 mt-4 flex flex-wrap justify-center gap-4">
+<button class="flex h-12 min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg bg-secondary px-6 text-base font-bold tracking-wide text-primary transition-opacity hover:opacity-90">
+	<a href="services.html"> كتشف خدماتنا </a>
+    <br><a href="https://fvision.sa/%d8%ae%d8%af%d9%85%d8%a7%d8%aa%d9%86%d8%a7/#">  </a>
+</button>
+<button class="flex h-12 min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg border border-white/30 bg-white/20 px-6 text-base font-bold tracking-wide text-white backdrop-blur-sm transition-colors hover:bg-white/30">
+<a href="Contact.html"> تواصل معنا </a>
+    <br>
+<a href="https://fvision.sa/%d8%a7%d8%aa%d8%b5%d9%84-%d8%a8%d9%86%d8%a7/">  </a>
+</button>
 </div>
-<!-- Gallery Section -->
-<div id="portfolio">
-  <div class="container">
-    <div class="section-title">
-      <h2>Our Works</h2>
-    </div>
-    <div class="row">
-      <div class="portfolio-items">
-        <div class="col-sm-6 col-md-4 col-lg-4">
-          <div class="portfolio-item">
-            <div class="hover-bg"> <a href="img/portfolio/01-large.jpg" title="Project Title" data-lightbox-gallery="gallery1">
-              <div class="hover-text">
-                <h4>Lorem Ipsum</h4>
-              </div>
-              <img src="img/portfolio/01-small.jpg" class="img-responsive" alt="Project Title"> </a> </div>
-          </div>
-        </div>
-        <div class="col-sm-6 col-md-4 col-lg-4">
-          <div class="portfolio-item">
-            <div class="hover-bg"> <a href="img/portfolio/02-large.jpg" title="Project Title" data-lightbox-gallery="gallery1">
-              <div class="hover-text">
-                <h4>Adipiscing Elit</h4>
-              </div>
-              <img src="img/portfolio/02-small.jpg" class="img-responsive" alt="Project Title"> </a> </div>
-          </div>
-        </div>
-        <div class="col-sm-6 col-md-4 col-lg-4">
-          <div class="portfolio-item">
-            <div class="hover-bg"> <a href="img/portfolio/03-large.jpg" title="Project Title" data-lightbox-gallery="gallery1">
-              <div class="hover-text">
-                <h4>Lorem Ipsum</h4>
-              </div>
-              <img src="img/portfolio/03-small.jpg" class="img-responsive" alt="Project Title"> </a> </div>
-          </div>
-        </div>
-        <div class="col-sm-6 col-md-4 col-lg-4">
-          <div class="portfolio-item">
-            <div class="hover-bg"> <a href="img/portfolio/04-large.jpg" title="Project Title" data-lightbox-gallery="gallery1">
-              <div class="hover-text">
-                <h4>Lorem Ipsum</h4>
-              </div>
-              <img src="img/portfolio/04-small.jpg" class="img-responsive" alt="Project Title"> </a> </div>
-          </div>
-        </div>
-        <div class="col-sm-6 col-md-4 col-lg-4">
-          <div class="portfolio-item">
-            <div class="hover-bg"> <a href="img/portfolio/05-large.jpg" title="Project Title" data-lightbox-gallery="gallery1">
-              <div class="hover-text">
-                <h4>Adipiscing Elit</h4>
-              </div>
-              <img src="img/portfolio/05-small.jpg" class="img-responsive" alt="Project Title"> </a> </div>
-          </div>
-        </div>
-        <div class="col-sm-6 col-md-4 col-lg-4">
-          <div class="portfolio-item">
-            <div class="hover-bg"> <a href="img/portfolio/06-large.jpg" title="Project Title" data-lightbox-gallery="gallery1">
-              <div class="hover-text">
-                <h4>Dolor Sit</h4>
-              </div>
-              <img src="img/portfolio/06-small.jpg" class="img-responsive" alt="Project Title"> </a> </div>
-          </div>
-        </div>
-        <div class="col-sm-6 col-md-4 col-lg-4">
-          <div class="portfolio-item">
-            <div class="hover-bg"> <a href="img/portfolio/07-large.jpg" title="Project Title" data-lightbox-gallery="gallery1">
-              <div class="hover-text">
-                <h4>Dolor Sit</h4>
-              </div>
-              <img src="img/portfolio/07-small.jpg" class="img-responsive" alt="Project Title"> </a> </div>
-          </div>
-        </div>
-        <div class="col-sm-6 col-md-4 col-lg-4">
-          <div class="portfolio-item">
-            <div class="hover-bg"> <a href="img/portfolio/08-large.jpg" title="Project Title" data-lightbox-gallery="gallery1">
-              <div class="hover-text">
-                <h4>Lorem Ipsum</h4>
-              </div>
-              <img src="img/portfolio/08-small.jpg" class="img-responsive" alt="Project Title"> </a> </div>
-          </div>
-        </div>
-        <div class="col-sm-6 col-md-4 col-lg-4">
-          <div class="portfolio-item">
-            <div class="hover-bg"> <a href="img/portfolio/09-large.jpg" title="Project Title" data-lightbox-gallery="gallery1">
-              <div class="hover-text">
-                <h4>Adipiscing Elit</h4>
-              </div>
-              <img src="img/portfolio/09-small.jpg" class="img-responsive" alt="Project Title"> </a> </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
+</section>
+<section class="py-16 sm:py-24 bg-background-light dark:bg-background-dark" id="about">
+<div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+<div class="flex flex-col gap-6">
+<h2 class="text-3xl md:text-4xl font-bold tracking-tight text-primary dark:text-white">من نحن</h2>
+<p class="text-base font-normal leading-relaxed text-gray-700 dark:text-gray-300">
+                            تأسست الشركة تحت مسمى مؤسسة عادل محمد المعبدي عام ١٤٢٤ هـ ، ومنذ تأسيسها أخذت على عاتقها التميز في العمل ، والسرعة في الإنجاز ، والدقة في المواعيد ، وإرضاء العملاء ، وتعمل جاهدة عبر طاقمها المتنوع والمكون من مهندسين وفنيين وإداريين لتحقيق أهدافها ، الذين يعملون بروح الفريق الواحد . وتصبح بعد فترة وجيزة من احدى المؤسسات الكبرى العاملة في مجال المقاولات العامة والصيانة وتأجير الأليات والمعدات الثقيلة إلى أن تحولت من مؤسسة فردية إلى شركة ذات مسؤولية محدودة ليكون مسماها القانوني شركة رؤية المستقبل للمقاولات العامة عام ١٤٤٠ هـ . وقد نفذت الشركة مشروعات عدة بين جهات حكومية وأهليه وقطاع خاص . تتخذ الشركة مكة المكرمة مركزاً رئيساً لها حيث تقع إدارة الشركة الشرائع مخطط الخضراء
+                        </p>
+<button class="flex w-fit cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 px-6 bg-secondary text-primary text-base font-bold tracking-wide hover:opacity-90 transition-opacity">
+	<a href="About.html"> تعرف على تاريخنا </a>
+    <br>
+<a href="Login.html">  </a>
+</button>
 </div>
-<!-- Testimonials Section -->
-<div id="testimonials">
-  <div class="container">
-    <div class="section-title">
-      <h2>Testimonials</h2>
-    </div>
-    <div class="row">
-      <div class="col-md-4">
-        <div class="testimonial">
-          <div class="testimonial-image"> <img src="img/testimonials/01.jpg" alt=""> </div>
-          <div class="testimonial-content">
-            <p>"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis sed dapibus leo nec ornare diam sedasd commodo nibh ante facilisis bibendum dolor feugiat at."</p>
-            <div class="testimonial-meta"> - John Doe </div>
-          </div>
-        </div>
-      </div>
-      <div class="col-md-4">
-        <div class="testimonial">
-          <div class="testimonial-image"> <img src="img/testimonials/02.jpg" alt=""> </div>
-          <div class="testimonial-content">
-            <p>"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis sed dapibus leo nec ornare diam sedasd commodo nibh ante facilisis."</p>
-            <div class="testimonial-meta"> - Johnathan Doe </div>
-          </div>
-        </div>
-      </div>
-      <div class="col-md-4">
-        <div class="testimonial">
-          <div class="testimonial-image"> <img src="img/testimonials/03.jpg" alt=""> </div>
-          <div class="testimonial-content">
-            <p>"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis sed dapibus leo nec ornare diam sedasd commodo nibh ante facilisis bibendum dolor feugiat at."</p>
-            <div class="testimonial-meta"> - John Doe </div>
-          </div>
-        </div>
-      </div>
-      <div class="row"> </div>
-      <div class="col-md-4">
-        <div class="testimonial">
-          <div class="testimonial-image"> <img src="img/testimonials/04.jpg" alt=""> </div>
-          <div class="testimonial-content">
-            <p>"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis sed dapibus leo nec ornare diam sedasd commodo nibh ante facilisis bibendum dolor feugiat at."</p>
-            <div class="testimonial-meta"> - Johnathan Doe </div>
-          </div>
-        </div>
-      </div>
-      <div class="col-md-4">
-        <div class="testimonial">
-          <div class="testimonial-image"> <img src="img/testimonials/05.jpg" alt=""> </div>
-          <div class="testimonial-content">
-            <p>"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis sed dapibus leo nec ornare diam sedasd commodo nibh ante facilisis bibendum dolor feugiat at."</p>
-            <div class="testimonial-meta"> - John Doe </div>
-          </div>
-        </div>
-      </div>
-      <div class="col-md-4">
-        <div class="testimonial">
-          <div class="testimonial-image"> <img src="img/testimonials/06.jpg" alt=""> </div>
-          <div class="testimonial-content">
-            <p>"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis sed dapibus leo nec ornare diam sedasd commodo nibh ante facilisis."</p>
-            <div class="testimonial-meta"> - Johnathan Doe </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
+<div class="w-full aspect-square rounded-xl overflow-hidden shadow-lg">
+<img src="https://imgg.io/images/2025/11/16/feba0ad2a4c97a0cf8590b5789a3d34d.png" width="624" height="500" class="w-full h-full object-cover" data-alt="A diverse leadership team in a modern office, discussing architectural plans."/>
 </div>
-<!-- Contact Section -->
-<div id="contact">
-  <div class="container">
-    <div class="col-md-8">
-      <div class="row">
-        <div class="section-title">
-          <h2>Get In Touch</h2>
-          <p>Please fill out the form below to send us an email and we will get back to you as soon as possible.</p>
-        </div>
-        <form name="sentMessage" id="contactForm" novalidate>
-          <div class="row">
-            <div class="col-md-6">
-              <div class="form-group">
-                <input type="text" id="name" class="form-control" placeholder="Name" required="required">
-                <p class="help-block text-danger"></p>
-              </div>
-            </div>
-            <div class="col-md-6">
-              <div class="form-group">
-                <input type="email" id="email" class="form-control" placeholder="Email" required="required">
-                <p class="help-block text-danger"></p>
-              </div>
-            </div>
-          </div>
-          <div class="form-group">
-            <textarea name="message" id="message" class="form-control" rows="4" placeholder="Message" required></textarea>
-            <p class="help-block text-danger"></p>
-          </div>
-          <div id="success"></div>
-          <button type="submit" class="btn btn-custom btn-lg">Send Message</button>
-        </form>
-      </div>
-    </div>
-    <div class="col-md-3 col-md-offset-1 contact-info">
-      <div class="contact-item">
-        <h4>Contact Info</h4>
-        <p><span>Address</span>4321 California St,<br>
-          San Francisco, CA 12345</p>
-      </div>
-      <div class="contact-item">
-        <p><span>Phone</span> +1 123 456 1234</p>
-      </div>
-      <div class="contact-item">
-        <p><span>Email</span> info@company.com</p>
-      </div>
-    </div>
-    <div class="col-md-12">
-      <div class="row">
-        <div class="social">
-          <ul>
-            <li><a href="#"><i class="fa fa-facebook"></i></a></li>
-            <li><a href="#"><i class="fa fa-twitter"></i></a></li>
-            <li><a href="#"><i class="fa fa-google-plus"></i></a></li>
-            <li><a href="#"><i class="fa fa-youtube"></i></a></li>
-          </ul>
-        </div>
-      </div>
-    </div>
-  </div>
 </div>
-<!-- Footer Section -->
-<div id="footer">
-  <div class="container text-center">
-    <p>&copy; 2017 INNOVA. Design by <a href="http://www.templatewire.com" rel="nofollow">TemplateWire</a></p>
-  </div>
+</section>
+<section class="py-16 sm:py-24 bg-gray-50 dark:bg-gray-900/50" id="services">
+<div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+<div class="text-center mb-12">
+<h2 class="text-3xl md:text-4xl font-bold tracking-tight text-primary dark:text-white">خدماتنا</h2>
+<p class="mt-4 max-w-2xl mx-auto text-lg text-gray-600 dark:text-gray-400">حلول شاملة لكل مرحلة من مراحل مشروعك.</p>
 </div>
-<script type="text/javascript" src="js/jquery.1.11.1.js"></script> 
-<script type="text/javascript" src="js/bootstrap.js"></script> 
-<script type="text/javascript" src="js/SmoothScroll.js"></script> 
-<script type="text/javascript" src="js/nivo-lightbox.js"></script> 
-<script type="text/javascript" src="js/jqBootstrapValidation.js"></script> 
-<script type="text/javascript" src="js/contact_me.js"></script> 
-<script type="text/javascript" src="js/main.js"></script>
-</body>
-</html>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<div class="flex flex-col items-center text-center gap-4 p-6 rounded-xl bg-background-light dark:bg-background-dark shadow-md">
+<div class="flex items-center justify-center size-16 rounded-full bg-secondary/10 text-secondary">
+<span class="material-symbols-outlined text-4xl">engineering</span>
+</div>
+<h3 class="text-xl font-bold text-primary dark:text-white">الهندسة المدنية</h3>
+<p class="text-gray-600 dark:text-gray-300">من البنية التحتية الأساسية إلى المشاريع الإنشائية المعقدة، نضع الأساس للتقدم.</p>
+</div>
+<div class="flex flex-col items-center text-center gap-4 p-6 rounded-xl bg-background-light dark:bg-background-dark shadow-md">
+<div class="flex items-center justify-center size-16 rounded-full bg-secondary/10 text-secondary">
+<span class="material-symbols-outlined text-4xl">electrical_services</span>
+</div>
+<h3 class="text-xl font-bold text-primary dark:text-white">حلول كهروميكانيكية</h3>
+<p class="text-gray-600 dark:text-gray-300">تصميم وتنفيذ أنظمة ميكانيكية وكهربائية وصحية متكاملة وعالية الكفاءة.</p>
+</div>
+<div class="flex flex-col items-center text-center gap-4 p-6 rounded-xl bg-background-light dark:bg-background-dark shadow-md">
+<div class="flex items-center justify-center size-16 rounded-full bg-secondary/10 text-secondary">
+<span class="material-symbols-outlined text-4xl">manage_accounts</span>
+</div>
+<h3 class="text-xl font-bold text-primary dark:text-white">إدارة المشاريع</h3>
+<p class="text-gray-600 dark:text-gray-300">إشراف دقيق على المشاريع من البداية إلى التسليم، مع ضمان الجودة والالتزام بالمواعيد.</p>
+</div>
+</div>
+</div>
+</section>
+<section class="py-16 sm:py-24 bg-background-light dark:bg-background-dark" id="partners">
+<div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+<div class="text-center mb-12">
+<h2 class="text-3xl md:text-4xl font-bold tracking-tight text-primary dark:text-white">شركاؤنا</h2>
+<p class="mt-4 max-w-2xl mx-auto text-lg text-gray-600 dark:text-gray-400">نفخر بالثقة التي يضعها فينا شركاء النجاح.</p>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-8 items-center">
+<div class="flex justify-center"><img alt="شعار الشريك 1" class="h-12 w-auto" src="https://imgg.io/images/2025/11/16/46c5666f3b8e9bfdda4bd1de3c8b92e0.png"/></div>
+<div class="flex justify-center"><a href="https://vsolution.com.sa/"><img alt="شعار الشريك 2" class="h-12 w-auto" src="https://imgg.io/images/2025/11/16/e3607f9aafcf2ac74f4111b24e63d84b.png"></a></div>
+<div class="flex justify-center"><img src="https://imgg.io/images/2025/11/16/23fc4f6222f943d40264cb43eb61e272.png" alt="شعار الشريك 3" width="4240" height="4240" class="h-12 w-auto"/></div>
+<div class="flex justify-center"><img alt="شعار الشريك 4" class="h-12 w-auto" src="https://imgg.io/images/2025/11/16/53dfb8672d2b8e8c8f99697926418e21.png"/></div>
+</div>
+</div>
+</section>
+<section class="py-16 sm:py-24 bg-gray-50 dark:bg-gray-900/50" id="projects">
+<div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+<div class="text-center mb-12">
+<h2 class="text-3xl md:text-4xl font-bold tracking-tight text-primary dark:text-white">أحدث مشاريعنا</h2>
+<p class="mt-4 max-w-2xl mx-auto text-lg text-gray-600 dark:text-gray-400">نظرة على بعض إنجازاتنا التي نفخر بها.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<div class="rounded-xl overflow-hidden shadow-lg bg-white dark:bg-background-dark group">
+<img class="w-full h-56 object-cover group-hover:scale-105 transition-transform duration-300" data-alt="A large-scale civil engineering construction site with cranes and workers." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAYrlUY7YKaIJd6W9wd3jZrkGcmdwm71tdFd5r8owt9HDWDe-tc18NpEgiu0bicCEMvx3fZiHoawvL6Pp6Q_LC17ypa0ecxLnJkcaOiGQ0P94QTyBTFr1Lr1DIN_Z46SVTR3DUOeIyif9sBuSCxCPsw5468MwBuaiLXn3RNJEXfdySm8pe061e21WdAM8vWnHR5UkrevmwkkN6kC8X7iX8SaWW7Oxc6362i3thOwPg-lH6iUxnbdPCmLXwIxddNI1a-8g981l3xIg"/>
+<div class="p-6">
+<h3 class="text-xl font-bold text-primary dark:text-white">مشروع تطوير البنية التحتية</h3>
+<p class="mt-2 text-gray-600 dark:text-gray-300">تطوير شبكة طرق وأنفاق متكاملة في مدينة الرياض.</p>
+</div>
+</div>
+<div class="rounded-xl overflow-hidden shadow-lg bg-white dark:bg-background-dark group">
+<img class="w-full h-56 object-cover group-hover:scale-105 transition-transform duration-300" data-alt="A modern office building with a glass facade." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBuGDN7Oi9TKZhjoKf16E6VVgrhIBSai-0z0NwlIuMPmZVqUeN4u96hRCfXirvi5MHQ5_seAXEfTCDTGmBOIbi4XO9ypUnL2Nw6px5Jec2AnwHTNYkI75M2SzUeW7XoSo3FMtatVaOirpde2ZXCvnG8RR2DAPu-aKKkpmyB6Cki1-P_p-BAWHnsq7QsazAudKc_miJY1JiGqYzQ2fuNCSLbyF_azRXIL1vUSBA7Rqe1zadrso1IZtQDHCQXxN7x9LXyIzXKflg2IA"/>
+<div class="p-6">
+<h3 class="text-xl font-bold text-primary dark:text-white">برج الصقر التجاري</h3>
+<p class="mt-2 text-gray-600 dark:text-gray-300">بناء وتجهيز برج مكتبي حديث في قلب العاصمة.</p>
+</div>
+</div>
+<div class="rounded-xl overflow-hidden shadow-lg bg-white dark:bg-background-dark group">
+<img class="w-full h-56 object-cover group-hover:scale-105 transition-transform duration-300" data-alt="A diverse leadership team in a modern office, discussing architectural plans." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBgQRBMxRA1lZGaE7g5NteRLCJBH8gxo4STd0WMI2adcViIVJDSnrO1RdYepb3F3gJc6Mylfht2ezkXAh_PZ7oO4nq_yvpkbaecJR0PxCVguHL6TOg_hbHYYRgXgnQytLHWLl0F7HP2CvFGfdEZnfd7O_kvrzS4xEhh_FoBtEApafUc3_hm1Q092yHg_DWWPZTiBXTv_lg6KV50uIRwXYFwIJ02biVeFeaVrV2XSMm5TpnfELlmIE0AizQ9SCNqrvHclCX14Yx6kw"/>
+<div class="p-6">
+<h3 class="text-xl font-bold text-primary dark:text-white">المقر الرئيسي لشركة استثمار</h3>
+<p class="mt-2 text-gray-600 dark:text-gray-300">إدارة وإنشاء المقر الرئيسي لإحدى الشركات الرائدة.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="bg-primary dark:bg-gray-900" id="contact">
+<div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-16 text-center">
+<h2 class="text-3xl font-bold tracking-tight text-white">تواصل معنا</h2>
+<p class="mt-4 text-lg text-gray-200">هل لديك مشروع في ذهنك؟ تواصل مع خبرائنا لاكتشاف كيف يمكننا تحقيق رؤيتك.</p>
+<div class="mt-8 flex justify-center">
+<button class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 px-8 bg-secondary text-primary text-base font-bold tracking-wide hover:opacity-90 transition-opacity">
+
+	<a href="Contact.html"> ابدأ مشروعك الآن </a>
+    <br>
+<a href="Login.html">  </a>
+</button>
+</div>
+</div>
+</section>
+</main>
+</div>
+</div>
+</body></html>
